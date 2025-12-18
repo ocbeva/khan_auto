@@ -1,0 +1,256 @@
+/* Каталог автомобилей */
+.catalog-page {
+  padding: 40px 20px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.catalog-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.catalog-header h1 {
+  font-family: 'Times New Roman', serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.subtitle {
+  font-size: 16px;
+  color: #666;
+}
+
+.subtitle .count {
+  font-weight: bold;
+  color: #111;
+}
+
+.catalog-info {
+  background: #f8f9fa;
+  padding: 15px 20px;
+  border-radius: 8px;
+  margin-bottom: 30px;
+  font-size: 14px;
+  color: #666;
+  border-left: 3px solid #0a2463;
+}
+
+.catalog-info p {
+  margin: 5px 0;
+}
+
+/* Загрузка */
+.loading {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 4px solid #f3f3f3;
+  border-top: 4px solid #0a2463;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin: 0 auto 20px;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Ошибка */
+.error {
+  text-align: center;
+  padding: 60px 20px;
+  background: #fff5f5;
+  border-radius: 8px;
+}
+
+.error button {
+  margin-top: 20px;
+  padding: 10px 25px;
+  background: #0a2463;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Сетка автомобилей */
+.cars-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+
+.car-card {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.car-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.12);
+}
+
+.car-image {
+  height: 220px;
+  overflow: hidden;
+}
+
+.car-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+
+.car-card:hover .car-image img {
+  transform: scale(1.05);
+}
+
+.car-content {
+  padding: 25px;
+}
+
+.car-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 20px;
+}
+
+.car-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #111;
+  margin: 0;
+}
+
+.car-year {
+  font-size: 14px;
+  color: #666;
+  background: #f5f5f5;
+  padding: 4px 10px;
+  border-radius: 12px;
+}
+
+/* Характеристики */
+.car-specs {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.spec-item {
+  display: flex;
+  justify-content: space-between;
+  padding-bottom: 8px;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.spec-label {
+  font-size: 13px;
+  color: #888;
+}
+
+.spec-value {
+  font-size: 14px;
+  font-weight: 500;
+  color: #111;
+}
+
+/* Цена */
+.car-price {
+  font-size: 24px;
+  font-weight: 600;
+  color: #0a2463;
+  margin: 20px 0;
+  text-align: center;
+  padding: 15px 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.05);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+/* Кнопки */
+.car-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.btn-details {
+  flex: 1;
+  display: inline-block;
+  padding: 12px 20px;
+  background: #111;
+  color: white;
+  text-decoration: none;
+  text-align: center;
+  border-radius: 6px;
+  font-size: 14px;
+  transition: background 0.3s;
+}
+
+.btn-details:hover {
+  background: #333;
+}
+
+.btn-order {
+  flex: 1;
+  padding: 12px 20px;
+  background: #0a2463;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  font-size: 14px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-order:hover {
+  background: #1a3a8f;
+}
+
+/* Футер каталога */
+.catalog-footer {
+  text-align: center;
+  padding: 20px;
+  color: #666;
+  font-size: 14px;
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Нет автомобилей */
+.no-cars {
+  text-align: center;
+  padding: 60px 20px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  color: #666;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .cars-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .car-specs {
+    grid-template-columns: 1fr;
+  }
+  
+  .car-actions {
+    flex-direction: column;
+  }
+}

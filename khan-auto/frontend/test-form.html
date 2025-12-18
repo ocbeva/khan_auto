@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Тест формы</title>
+</head>
+<body>
+    <h2>Тест формы консультации</h2>
+    <form id="consultationForm">
+        <input type="text" name="name" placeholder="Имя" value="Иван" required><br><br>
+        <input type="tel" name="phone" placeholder="Телефон" value="+79161234567" required><br><br>
+        <input type="email" name="email" placeholder="Email" value="test@mail.ru"><br><br>
+        <input type="text" name="type" placeholder="Тип" value="Консультация"><br><br>
+        <textarea name="message" placeholder="Сообщение">Тестовое сообщение</textarea><br><br>
+        <button type="submit">Отправить тест</button>
+    </form>
+
+    <script>
+        document.getElementById('consultationForm').addEventListener('submit', async (e) => {
+            e.preventDefault();
+            
+            const formData = {
+                name: e.target.name.value,
+                phone: e.target.phone.value,
+                email: e.target.email.value,
+                type: e.target.type.value,
+                message: e.target.message.value
+            };
+            
+            console.log('Отправляю данные:', formData);
+            
+            try {
+                const response = await fetch('http://localhost:5000/api/consultation', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json'
+                    },
+                    body: JSON.stringify(formData)
+                });
+                
+                const result = await response.json();
+                console.log('Ответ сервера:', result);
+                
+                if (result.success) {
+                    alert('✅ ' + result.message);
+                } else {
+                    alert('❌ ' + result.message);
+                }
+                
+            } catch (error) {
+                console.error('Ошибка:', error);
+                alert('❌ Ошибка подключения к серверу');
+            }
+        });
+    </script>
+</body>
+</html>

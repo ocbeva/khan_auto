@@ -1,0 +1,404 @@
+/* Страница О себе */
+.about-page {
+  font-family: 'Helvetica Neue', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fff;
+}
+
+/* Герой секция */
+.about-hero {
+  padding: 120px 40px 80px;
+  background: linear-gradient(135deg, #fafafa 0%, #fff 100%);
+  text-align: center;
+  position: relative;
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.hero-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 56px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  color: #111;
+  letter-spacing: -0.5px;
+}
+
+.hero-divider {
+  width: 100px;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(0,0,0,0.1), transparent);
+  margin: 0 auto 40px;
+}
+
+.hero-subtitle {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: #666;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* История компании */
+.history-section {
+  padding: 100px 40px;
+  background: #fff;
+}
+
+.timeline {
+  position: relative;
+  max-width: 800px;
+  margin: 60px auto 0;
+  padding: 20px 0;
+}
+
+.timeline::before {
+  content: '';
+  position: absolute;
+  left: 50%;
+  top: 0;
+  bottom: 0;
+  width: 1px;
+  background: rgba(0, 0, 0, 0.1);
+  transform: translateX(-50%);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 60px;
+  width: 50%;
+  padding-right: 40px;
+}
+
+.timeline-item.right {
+  margin-left: 50%;
+  padding-left: 40px;
+  padding-right: 0;
+}
+
+.timeline-content {
+  position: relative;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.timeline-content:hover {
+  border-color: rgba(0, 0, 0, 0.15);
+}
+
+.timeline-marker {
+  position: absolute;
+  right: -6px;
+  top: 50%;
+  width: 12px;
+  height: 12px;
+  background: #111;
+  border-radius: 50%;
+  transform: translateY(-50%);
+}
+
+.timeline-item.right .timeline-marker {
+  right: auto;
+  left: -6px;
+}
+
+.timeline-year {
+  font-family: 'Times New Roman', serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.timeline-event {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 10px;
+  color: #111;
+}
+
+.timeline-details {
+  font-size: 15px;
+  color: #666;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* Философия */
+.philosophy-section {
+  padding: 100px 40px;
+  background: #fafafa;
+}
+
+.philosophy-content {
+  max-width: 800px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: center;
+}
+
+.philosophy-header {
+  border-right: 1px solid rgba(0, 0, 0, 0.05);
+  padding-right: 60px;
+}
+
+.philosophy-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 30px;
+  color: #111;
+}
+
+.philosophy-quote {
+  font-size: 20px;
+  line-height: 1.6;
+  color: #111;
+  font-style: italic;
+  margin-bottom: 20px;
+  position: relative;
+  padding-left: 30px;
+}
+
+.philosophy-quote::before {
+  content: '"';
+  position: absolute;
+  left: 0;
+  top: -10px;
+  font-size: 40px;
+  font-family: 'Times New Roman', serif;
+  color: rgba(0, 0, 0, 0.1);
+}
+
+.philosophy-author {
+  font-size: 15px;
+  color: #666;
+  font-weight: 300;
+  text-align: right;
+}
+
+.philosophy-text {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #666;
+  font-weight: 300;
+}
+
+.philosophy-text p {
+  margin-bottom: 20px;
+}
+
+/* Ценности */
+.values-section {
+  padding: 100px 40px;
+  background: #fff;
+}
+
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1100px;
+  margin: 60px auto 0;
+}
+
+.value-card {
+  padding: 40px 30px;
+  text-align: center;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.value-card:hover {
+  border-color: rgba(0, 0, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.value-icon {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.value-title {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.value-description {
+  font-size: 15px;
+  color: #666;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+/* CTA */
+.about-cta {
+  padding: 120px 40px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.cta-text {
+  font-size: 18px;
+  font-weight: 300;
+  line-height: 1.6;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 40px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.cta-actions {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.cta-button {
+  display: inline-block;
+  padding: 18px 35px;
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.cta-button.primary {
+  background: #fff;
+  color: #111;
+  border: 1px solid #fff;
+}
+
+.cta-button.primary:hover {
+  background: transparent;
+  color: #fff;
+}
+
+.cta-button.secondary {
+  background: transparent;
+  color: #fff;
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.cta-button.secondary:hover {
+  background: #fff;
+  color: #111;
+  border-color: #fff;
+}
+
+/* Адаптивность */
+@media (max-width: 1024px) {
+  .philosophy-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+  
+  .philosophy-header {
+    border-right: none;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    padding-right: 0;
+    padding-bottom: 40px;
+  }
+}
+
+@media (max-width: 768px) {
+  .about-hero,
+  .history-section,
+  .philosophy-section,
+  .values-section,
+  .about-cta {
+    padding: 60px 20px;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+  }
+  
+  .timeline::before {
+    left: 0;
+  }
+  
+  .timeline-item {
+    width: 100%;
+    padding-left: 40px;
+    padding-right: 0;
+  }
+  
+  .timeline-item.right {
+    margin-left: 0;
+    padding-left: 40px;
+  }
+  
+  .timeline-marker {
+    left: -6px;
+    right: auto;
+  }
+  
+  .timeline-item.right .timeline-marker {
+    left: -6px;
+  }
+  
+  .section-title,
+  .philosophy-title,
+  .cta-title {
+    font-size: 28px;
+  }
+  
+  .values-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cta-actions {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .cta-button {
+    width: 100%;
+    max-width: 300px;
+    text-align: center;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-title {
+    font-size: 28px;
+  }
+  
+  .philosophy-quote {
+    font-size: 18px;
+    padding-left: 20px;
+  }
+  
+  .philosophy-quote::before {
+    font-size: 30px;
+  }
+}

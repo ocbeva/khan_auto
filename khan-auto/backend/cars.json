@@ -1,0 +1,32 @@
+ [
+  {
+    "id": 1,
+    "brand": "Mercedes-Benz",
+    "model": "S-Class",
+    "year": 2023,
+    "price": 15000000,
+    "image": "/uploads/mercedes.jpg",
+    "description": "Представительский седан",
+    "features": {
+      "engine": "3.0L V6",
+      "power": "367 л.с.",
+      "transmission": "Автомат",
+      "color": "Черный"
+    }
+  },
+  {
+    "id": 2,
+    "brand": "BMW",
+    "model": "X7",
+    "year": 2022,
+    "price": 12000000,
+    "image": "/uploads/bmw.jpg",
+    "description": "Премиальный SUV",
+    "features": {
+      "engine": "4.4L V8",
+      "power": "530 л.с.",
+      "transmission": "Автомат",
+      "color": "Белый"
+    }
+  }
+]

@@ -1,0 +1,423 @@
+/* Страница Контакты */
+.contacts-page {
+  font-family: 'Helvetica Neue', -apple-system, BlinkMacSystemFont, sans-serif;
+  background: #fff;
+}
+
+/* Герой секция */
+.contacts-hero {
+  padding: 100px 40px 60px;
+  background: linear-gradient(to right, #fafafa, #fff);
+  text-align: center;
+}
+
+.hero-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 48px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #111;
+}
+
+.hero-subtitle {
+  font-size: 16px;
+  font-weight: 300;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #666;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+/* Контактные данные */
+.contacts-section {
+  padding: 80px 40px;
+  background: #fff;
+}
+
+.contacts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.contact-card {
+  padding: 40px 30px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+  background: #fff;
+}
+
+.contact-card:hover {
+  border-color: rgba(0, 0, 0, 0.15);
+  transform: translateY(-5px);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+}
+
+.contact-icon {
+  font-size: 32px;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.contact-type {
+  font-size: 20px;
+  font-weight: 400;
+  margin-bottom: 25px;
+  color: #111;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.contact-details p {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 15px;
+  color: #666;
+  font-weight: 300;
+  line-height: 1.5;
+}
+
+.detail-icon {
+  font-size: 16px;
+  opacity: 0.7;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.contact-details a {
+  color: #111;
+  text-decoration: none;
+  transition: opacity 0.3s;
+}
+
+.contact-details a:hover {
+  opacity: 0.7;
+}
+
+/* Команда */
+.team-section {
+  padding: 80px 40px;
+  background: #fafafa;
+}
+
+.section-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.section-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.section-subtitle {
+  font-size: 15px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #999;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.team-card {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 30px;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+
+.team-card:hover {
+  border-color: rgba(0, 0, 0, 0.1);
+}
+
+.team-icon {
+  font-size: 28px;
+  width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5f5;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.team-info {
+  flex: 1;
+}
+
+.team-name {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 5px;
+  color: #111;
+}
+
+.team-role {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 12px;
+  font-weight: 300;
+}
+
+.team-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  color: #111;
+  text-decoration: none;
+  font-weight: 300;
+  transition: opacity 0.3s;
+}
+
+.team-contact:hover {
+  opacity: 0.7;
+}
+
+.contact-icon {
+  font-size: 16px;
+  opacity: 0.7;
+}
+
+/* Форма обратной связи */
+.form-section {
+  padding: 80px 40px;
+  background: #fff;
+}
+
+.form-wrapper {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 50px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  background: #fff;
+}
+
+.form-header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.form-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin-bottom: 15px;
+  color: #111;
+}
+
+.form-subtitle {
+  font-size: 15px;
+  color: #666;
+  font-weight: 300;
+  line-height: 1.6;
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.form-group {
+  position: relative;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 16px 20px;
+  font-size: 15px;
+  font-family: 'Helvetica Neue', sans-serif;
+  font-weight: 300;
+  color: #111;
+  background: #fff;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  appearance: none;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: #111;
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+.form-select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' fill='%23111' viewBox='0 0 16 16'%3E%3Cpath d='M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 20px center;
+  background-size: 12px;
+  padding-right: 50px;
+}
+
+.form-submit {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 18px 35px;
+  background: #111;
+  color: #fff;
+  border: 1px solid #111;
+  font-size: 14px;
+  font-weight: 300;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  margin-top: 10px;
+}
+
+.form-submit:hover {
+  background: transparent;
+  color: #111;
+}
+
+.submit-icon {
+  font-size: 16px;
+}
+
+/* CTA секция */
+.contacts-cta {
+  padding: 100px 40px;
+  background: #111;
+  color: #fff;
+  text-align: center;
+}
+
+.cta-content {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.cta-title {
+  font-family: 'Times New Roman', serif;
+  font-size: 36px;
+  font-weight: 400;
+  margin-bottom: 20px;
+  color: #fff;
+}
+
+.cta-text {
+  font-size: 16px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.7);
+  margin-bottom: 30px;
+}
+
+.cta-phone {
+  display: inline-flex;
+  align-items: center;
+  gap: 15px;
+  font-size: 32px;
+  color: #fff;
+  text-decoration: none;
+  font-weight: 300;
+  margin-bottom: 20px;
+  transition: opacity 0.3s;
+}
+
+.cta-phone:hover {
+  opacity: 0.8;
+}
+
+.phone-icon {
+  font-size: 28px;
+}
+
+.cta-note {
+  font-size: 14px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.5);
+  letter-spacing: 1px;
+  text-transform: uppercase;
+}
+
+/* Адаптивность */
+@media (max-width: 768px) {
+  .contacts-hero,
+  .contacts-section,
+  .team-section,
+  .form-section,
+  .contacts-cta {
+    padding: 60px 20px;
+  }
+  
+  .hero-title {
+    font-size: 36px;
+  }
+  
+  .section-title {
+    font-size: 28px;
+  }
+  
+  .form-title {
+    font-size: 28px;
+  }
+  
+  .cta-title {
+    font-size: 28px;
+  }
+  
+  .cta-phone {
+    font-size: 24px;
+  }
+  
+  .contacts-grid,
+  .team-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .form-wrapper {
+    padding: 30px 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .team-card {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .team-icon {
+    margin-bottom: 15px;
+  }
+  
+  .contact-details p {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 5px;
+  }
+} 
